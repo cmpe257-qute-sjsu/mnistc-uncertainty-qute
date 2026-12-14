@@ -1,8 +1,6 @@
 # CMPE 257 QUTE project — base requirements
-# Install these, then generate the real lock file:
-#   pip install -r requirements.txt
-#   pip freeze > requirements.lock.txt
-# Commit requirements.lock.txt. That file, not this one, is the environment of record.
+
+# Install with: pip install -r requirements.txt
 
 torch>=2.0
 torchvision>=0.15
