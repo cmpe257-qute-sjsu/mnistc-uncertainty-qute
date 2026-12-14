@@ -75,8 +75,8 @@ comes from the CSVs committed in `results/`:
 | `results/tables/cost_table.csv` | Parameters, passes, CPU latency |
 | `results/small_cnn/` | Same tables for the exploratory small CNN |
 
-To use the Drive files instead of retraining, unzip them into `checkpoints/`
-and `results/predictions/` and skip step 1 below.
+To use the Drive files instead of retraining, unzip them into checkpoints/ and results/preds/conditions/ 
+and skip steps 1 and 2 below.
 
 ## Reproduce the results
 
@@ -136,6 +136,7 @@ python -m eval.export_demo_data --display-seed 22    # another seed
 | `models/` | Shared CNN, QUTE early exits and output blocks. | Smitha |
 | `baselines/` | BASE, MC Dropout, deep ensemble. | Anusha |
 | `qute/` | QUTE trainer, weight transfer, ablation switch. | Smitha |
+| `experiments/` | Width sweep used to pick the small CNN. | Smitha |
 | `eval/` | Metrics, prediction, detection, delay, significance, cost, demo export. | All |
 | `demo/` | Live demo page from the presentation. | Smitha |
 | `tests/` | Smoke test and implementation checks. | All |
@@ -152,7 +153,7 @@ We did not use notebooks; everything runs from the scripts above.
 - Datasets and checkpoints stay out of git. MNIST-C is a few hundred MB.
 - Interface owners: Abirami owns data identity, Smitha owns the CNN definition,
   Anusha owns the metrics. Changing any of these needs a version note and a review.
-- Work on a branch and open a pull request. Do not commit to `main` directly.
+- We worked on branches with pull requests for all code changes
 - Record commit hash, config version and seed for every run in `RUNLOG.md`.
 
 ## Known deviations from the paper
